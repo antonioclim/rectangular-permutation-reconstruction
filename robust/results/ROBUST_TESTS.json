@@ -1,0 +1,4448 @@
+{
+  "harary_cases": [
+    {
+      "n": 3,
+      "d": 2,
+      "queries": 6,
+      "mincut": 2,
+      "min_corner": 2,
+      "witness_distance": 2
+    },
+    {
+      "n": 4,
+      "d": 2,
+      "queries": 8,
+      "mincut": 2,
+      "min_corner": 2,
+      "witness_distance": 2
+    },
+    {
+      "n": 4,
+      "d": 3,
+      "queries": 12,
+      "mincut": 3,
+      "min_corner": 3,
+      "witness_distance": 3
+    },
+    {
+      "n": 5,
+      "d": 2,
+      "queries": 15,
+      "mincut": 2,
+      "min_corner": 2,
+      "witness_distance": 2
+    },
+    {
+      "n": 5,
+      "d": 3,
+      "queries": 24,
+      "mincut": 3,
+      "min_corner": 3,
+      "witness_distance": 3
+    },
+    {
+      "n": 5,
+      "d": 4,
+      "queries": 30,
+      "mincut": 4,
+      "min_corner": 4,
+      "witness_distance": 4
+    },
+    {
+      "n": 6,
+      "d": 2,
+      "queries": 18,
+      "mincut": 2,
+      "min_corner": 2,
+      "witness_distance": 2
+    },
+    {
+      "n": 6,
+      "d": 3,
+      "queries": 27,
+      "mincut": 3,
+      "min_corner": 3,
+      "witness_distance": 3
+    },
+    {
+      "n": 6,
+      "d": 4,
+      "queries": 36,
+      "mincut": 4,
+      "min_corner": 4,
+      "witness_distance": 4
+    },
+    {
+      "n": 6,
+      "d": 5,
+      "queries": 45,
+      "mincut": 5,
+      "min_corner": 5,
+      "witness_distance": 5
+    },
+    {
+      "n": 7,
+      "d": 2,
+      "queries": 28,
+      "mincut": 2,
+      "min_corner": 2,
+      "witness_distance": 2
+    },
+    {
+      "n": 7,
+      "d": 3,
+      "queries": 44,
+      "mincut": 3,
+      "min_corner": 3,
+      "witness_distance": 3
+    },
+    {
+      "n": 7,
+      "d": 4,
+      "queries": 56,
+      "mincut": 4,
+      "min_corner": 4,
+      "witness_distance": 4
+    },
+    {
+      "n": 7,
+      "d": 5,
+      "queries": 72,
+      "mincut": 5,
+      "min_corner": 5,
+      "witness_distance": 5
+    },
+    {
+      "n": 7,
+      "d": 6,
+      "queries": 84,
+      "mincut": 6,
+      "min_corner": 6,
+      "witness_distance": 6
+    },
+    {
+      "n": 8,
+      "d": 2,
+      "queries": 32,
+      "mincut": 2,
+      "min_corner": 2,
+      "witness_distance": 2
+    },
+    {
+      "n": 8,
+      "d": 3,
+      "queries": 48,
+      "mincut": 3,
+      "min_corner": 3,
+      "witness_distance": 3
+    },
+    {
+      "n": 8,
+      "d": 4,
+      "queries": 64,
+      "mincut": 4,
+      "min_corner": 4,
+      "witness_distance": 4
+    },
+    {
+      "n": 8,
+      "d": 5,
+      "queries": 80,
+      "mincut": 5,
+      "min_corner": 5,
+      "witness_distance": 5
+    },
+    {
+      "n": 8,
+      "d": 6,
+      "queries": 96,
+      "mincut": 6,
+      "min_corner": 6,
+      "witness_distance": 6
+    },
+    {
+      "n": 8,
+      "d": 7,
+      "queries": 112,
+      "mincut": 7,
+      "min_corner": 7,
+      "witness_distance": 7
+    },
+    {
+      "n": 9,
+      "d": 2,
+      "queries": 45,
+      "mincut": 2,
+      "min_corner": 2,
+      "witness_distance": 2
+    },
+    {
+      "n": 9,
+      "d": 3,
+      "queries": 70,
+      "mincut": 3,
+      "min_corner": 3,
+      "witness_distance": 3
+    },
+    {
+      "n": 9,
+      "d": 4,
+      "queries": 90,
+      "mincut": 4,
+      "min_corner": 4,
+      "witness_distance": 4
+    },
+    {
+      "n": 9,
+      "d": 5,
+      "queries": 115,
+      "mincut": 5,
+      "min_corner": 5,
+      "witness_distance": 5
+    },
+    {
+      "n": 9,
+      "d": 6,
+      "queries": 135,
+      "mincut": 6,
+      "min_corner": 6,
+      "witness_distance": 6
+    },
+    {
+      "n": 9,
+      "d": 7,
+      "queries": 160,
+      "mincut": 7,
+      "min_corner": 7,
+      "witness_distance": 7
+    },
+    {
+      "n": 9,
+      "d": 8,
+      "queries": 180,
+      "mincut": 8,
+      "min_corner": 8,
+      "witness_distance": 8
+    },
+    {
+      "n": 10,
+      "d": 2,
+      "queries": 50,
+      "mincut": 2,
+      "min_corner": 2,
+      "witness_distance": 2
+    },
+    {
+      "n": 10,
+      "d": 3,
+      "queries": 75,
+      "mincut": 3,
+      "min_corner": 3,
+      "witness_distance": 3
+    },
+    {
+      "n": 10,
+      "d": 4,
+      "queries": 100,
+      "mincut": 4,
+      "min_corner": 4,
+      "witness_distance": 4
+    },
+    {
+      "n": 10,
+      "d": 5,
+      "queries": 125,
+      "mincut": 5,
+      "min_corner": 5,
+      "witness_distance": 5
+    },
+    {
+      "n": 10,
+      "d": 6,
+      "queries": 150,
+      "mincut": 6,
+      "min_corner": 6,
+      "witness_distance": 6
+    },
+    {
+      "n": 10,
+      "d": 7,
+      "queries": 175,
+      "mincut": 7,
+      "min_corner": 7,
+      "witness_distance": 7
+    },
+    {
+      "n": 10,
+      "d": 8,
+      "queries": 200,
+      "mincut": 8,
+      "min_corner": 8,
+      "witness_distance": 8
+    },
+    {
+      "n": 10,
+      "d": 9,
+      "queries": 225,
+      "mincut": 9,
+      "min_corner": 9,
+      "witness_distance": 9
+    },
+    {
+      "n": 11,
+      "d": 2,
+      "queries": 66,
+      "mincut": 2,
+      "min_corner": 2,
+      "witness_distance": 2
+    },
+    {
+      "n": 11,
+      "d": 3,
+      "queries": 102,
+      "mincut": 3,
+      "min_corner": 3,
+      "witness_distance": 3
+    },
+    {
+      "n": 11,
+      "d": 4,
+      "queries": 132,
+      "mincut": 4,
+      "min_corner": 4,
+      "witness_distance": 4
+    },
+    {
+      "n": 11,
+      "d": 5,
+      "queries": 168,
+      "mincut": 5,
+      "min_corner": 5,
+      "witness_distance": 5
+    },
+    {
+      "n": 11,
+      "d": 6,
+      "queries": 198,
+      "mincut": 6,
+      "min_corner": 6,
+      "witness_distance": 6
+    },
+    {
+      "n": 11,
+      "d": 7,
+      "queries": 234,
+      "mincut": 7,
+      "min_corner": 7,
+      "witness_distance": 7
+    },
+    {
+      "n": 11,
+      "d": 8,
+      "queries": 264,
+      "mincut": 8,
+      "min_corner": 8,
+      "witness_distance": 8
+    },
+    {
+      "n": 11,
+      "d": 9,
+      "queries": 300,
+      "mincut": 9,
+      "min_corner": 9,
+      "witness_distance": 9
+    },
+    {
+      "n": 11,
+      "d": 10,
+      "queries": 330,
+      "mincut": 10,
+      "min_corner": 10,
+      "witness_distance": 10
+    },
+    {
+      "n": 12,
+      "d": 2,
+      "queries": 72,
+      "mincut": 2,
+      "min_corner": 2,
+      "witness_distance": 2
+    },
+    {
+      "n": 12,
+      "d": 3,
+      "queries": 108,
+      "mincut": 3,
+      "min_corner": 3,
+      "witness_distance": 3
+    },
+    {
+      "n": 12,
+      "d": 4,
+      "queries": 144,
+      "mincut": 4,
+      "min_corner": 4,
+      "witness_distance": 4
+    },
+    {
+      "n": 12,
+      "d": 5,
+      "queries": 180,
+      "mincut": 5,
+      "min_corner": 5,
+      "witness_distance": 5
+    },
+    {
+      "n": 12,
+      "d": 6,
+      "queries": 216,
+      "mincut": 6,
+      "min_corner": 6,
+      "witness_distance": 6
+    },
+    {
+      "n": 12,
+      "d": 7,
+      "queries": 252,
+      "mincut": 7,
+      "min_corner": 7,
+      "witness_distance": 7
+    },
+    {
+      "n": 12,
+      "d": 8,
+      "queries": 288,
+      "mincut": 8,
+      "min_corner": 8,
+      "witness_distance": 8
+    },
+    {
+      "n": 12,
+      "d": 9,
+      "queries": 324,
+      "mincut": 9,
+      "min_corner": 9,
+      "witness_distance": 9
+    },
+    {
+      "n": 12,
+      "d": 10,
+      "queries": 360,
+      "mincut": 10,
+      "min_corner": 10,
+      "witness_distance": 10
+    },
+    {
+      "n": 12,
+      "d": 11,
+      "queries": 396,
+      "mincut": 11,
+      "min_corner": 11,
+      "witness_distance": 11
+    }
+  ],
+  "restricted_cut_cases": [
+    {
+      "n": 4,
+      "graph_mask": 0,
+      "edges": 0,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 1,
+      "edges": 1,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 2,
+      "edges": 1,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 3,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 4,
+      "edges": 1,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 5,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 6,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 7,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 8,
+      "edges": 1,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 9,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 10,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 11,
+      "edges": 3,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 12,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 13,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 14,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 15,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 16,
+      "edges": 1,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 17,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 18,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 19,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 20,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 21,
+      "edges": 3,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 22,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 23,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 24,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 25,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 26,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 27,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 28,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 29,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 30,
+      "edges": 4,
+      "min_distance": 2,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 31,
+      "edges": 5,
+      "min_distance": 2,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 32,
+      "edges": 1,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 33,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 34,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 35,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 36,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 37,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 38,
+      "edges": 3,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 39,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 40,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 41,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 42,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 43,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 44,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 45,
+      "edges": 4,
+      "min_distance": 2,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 46,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 47,
+      "edges": 5,
+      "min_distance": 2,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 48,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 49,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 50,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 51,
+      "edges": 4,
+      "min_distance": 2,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 52,
+      "edges": 3,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 53,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 54,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 55,
+      "edges": 5,
+      "min_distance": 2,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 56,
+      "edges": 3,
+      "min_distance": 0,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 57,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 58,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 59,
+      "edges": 5,
+      "min_distance": 2,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 60,
+      "edges": 4,
+      "min_distance": 1,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 61,
+      "edges": 5,
+      "min_distance": 2,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 62,
+      "edges": 5,
+      "min_distance": 2,
+      "pairs": 276
+    },
+    {
+      "n": 4,
+      "graph_mask": 63,
+      "edges": 6,
+      "min_distance": 3,
+      "pairs": 276
+    },
+    {
+      "n": 6,
+      "graph_mask": 0,
+      "edges": 0,
+      "min_distance": 0,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 645,
+      "edges": 4,
+      "min_distance": 0,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 947,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 1243,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 1487,
+      "edges": 8,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 1702,
+      "edges": 6,
+      "min_distance": 0,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 2851,
+      "edges": 6,
+      "min_distance": 0,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 3321,
+      "edges": 8,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 3786,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 4600,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 4967,
+      "edges": 8,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 5947,
+      "edges": 9,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 5979,
+      "edges": 9,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 6314,
+      "edges": 6,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 6378,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 6947,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 7446,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 8821,
+      "edges": 7,
+      "min_distance": 0,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 9257,
+      "edges": 5,
+      "min_distance": 0,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 12085,
+      "edges": 9,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 12288,
+      "edges": 2,
+      "min_distance": 0,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 12388,
+      "edges": 5,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 12501,
+      "edges": 7,
+      "min_distance": 0,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 12924,
+      "edges": 8,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 13540,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 14991,
+      "edges": 9,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 15929,
+      "edges": 9,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 17039,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 18267,
+      "edges": 9,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 21041,
+      "edges": 6,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 21323,
+      "edges": 8,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 21334,
+      "edges": 8,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 21836,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 22329,
+      "edges": 9,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 23084,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 23221,
+      "edges": 9,
+      "min_distance": 3,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 24329,
+      "edges": 8,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 24978,
+      "edges": 6,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 25627,
+      "edges": 7,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 25783,
+      "edges": 9,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 26328,
+      "edges": 8,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 26728,
+      "edges": 6,
+      "min_distance": 1,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 26748,
+      "edges": 8,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 27374,
+      "edges": 10,
+      "min_distance": 3,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 28199,
+      "edges": 9,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 28620,
+      "edges": 10,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 28650,
+      "edges": 11,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 29020,
+      "edges": 8,
+      "min_distance": 0,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 29795,
+      "edges": 8,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 30587,
+      "edges": 12,
+      "min_distance": 4,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 31531,
+      "edges": 10,
+      "min_distance": 3,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 32035,
+      "edges": 9,
+      "min_distance": 2,
+      "pairs": 258840
+    },
+    {
+      "n": 6,
+      "graph_mask": 32767,
+      "edges": 15,
+      "min_distance": 5,
+      "pairs": 258840
+    }
+  ],
+  "sparse_cut_cases": [
+    {
+      "n": 3,
+      "t": 1,
+      "graph_mask": 0,
+      "signals": 7,
+      "pairs": 21,
+      "distance": 0
+    },
+    {
+      "n": 3,
+      "t": 1,
+      "graph_mask": 1,
+      "signals": 7,
+      "pairs": 21,
+      "distance": 0
+    },
+    {
+      "n": 3,
+      "t": 1,
+      "graph_mask": 2,
+      "signals": 7,
+      "pairs": 21,
+      "distance": 0
+    },
+    {
+      "n": 3,
+      "t": 1,
+      "graph_mask": 3,
+      "signals": 7,
+      "pairs": 21,
+      "distance": 1
+    },
+    {
+      "n": 3,
+      "t": 1,
+      "graph_mask": 4,
+      "signals": 7,
+      "pairs": 21,
+      "distance": 0
+    },
+    {
+      "n": 3,
+      "t": 1,
+      "graph_mask": 5,
+      "signals": 7,
+      "pairs": 21,
+      "distance": 1
+    },
+    {
+      "n": 3,
+      "t": 1,
+      "graph_mask": 6,
+      "signals": 7,
+      "pairs": 21,
+      "distance": 1
+    },
+    {
+      "n": 3,
+      "t": 1,
+      "graph_mask": 7,
+      "signals": 7,
+      "pairs": 21,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 0,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 1,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 2,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 3,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 4,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 5,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 6,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 7,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 8,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 9,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 10,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 11,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 12,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 13,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 14,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 15,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 16,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 17,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 18,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 19,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 20,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 21,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 22,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 23,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 24,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 25,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 26,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 27,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 28,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 29,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 30,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 31,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 32,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 33,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 34,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 35,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 36,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 37,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 38,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 39,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 40,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 41,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 42,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 43,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 44,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 45,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 46,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 47,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 48,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 49,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 50,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 51,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 52,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 53,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 54,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 55,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 56,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 57,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 58,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 59,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 60,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 61,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 62,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 1,
+      "graph_mask": 63,
+      "signals": 13,
+      "pairs": 78,
+      "distance": 3
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 0,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 1,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 2,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 3,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 4,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 5,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 6,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 7,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 8,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 9,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 10,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 11,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 12,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 13,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 14,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 15,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 16,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 17,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 18,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 19,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 20,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 21,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 22,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 23,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 24,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 25,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 26,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 27,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 28,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 29,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 30,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 31,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 32,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 33,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 34,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 35,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 36,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 37,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 38,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 39,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 40,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 41,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 42,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 43,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 44,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 45,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 46,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 47,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 48,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 49,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 50,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 51,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 52,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 53,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 54,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 55,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 56,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 0
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 57,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 58,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 59,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 60,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 1
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 61,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 62,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 2
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "graph_mask": 63,
+      "signals": 19,
+      "pairs": 171,
+      "distance": 3
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 0,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 0
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 204,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 274,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 0
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 321,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 0
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 389,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 449,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 457,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 485,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 2
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 557,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 0
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 665,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 2
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 686,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 916,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 953,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 2
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 955,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 3
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 966,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 1,
+      "graph_mask": 1023,
+      "signals": 21,
+      "pairs": 210,
+      "distance": 4
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 0,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 0
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 204,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 274,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 0
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 321,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 0
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 389,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 449,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 457,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 485,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 2
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 557,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 0
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 665,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 2
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 686,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 916,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 953,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 2
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 955,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 3
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 966,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 1
+    },
+    {
+      "n": 5,
+      "t": 2,
+      "graph_mask": 1023,
+      "signals": 51,
+      "pairs": 1275,
+      "distance": 4
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 0,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 0
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 149,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 0
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 1020,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 2199,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 5542,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 5847,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 13469,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 14990,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 18377,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 18799,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 20779,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 20862,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 21041,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 23221,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 3
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 26742,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 30587,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 4
+    },
+    {
+      "n": 6,
+      "t": 1,
+      "graph_mask": 32767,
+      "signals": 31,
+      "pairs": 465,
+      "distance": 5
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 0,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 0
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 149,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 0
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 1020,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 2199,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 5542,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 5847,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 13469,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 14990,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 18377,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 18799,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 20779,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 20862,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 21041,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 23221,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 3
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 26742,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 30587,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 4
+    },
+    {
+      "n": 6,
+      "t": 2,
+      "graph_mask": 32767,
+      "signals": 121,
+      "pairs": 7260,
+      "distance": 5
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 0,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 0
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 149,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 0
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 1020,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 2199,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 5542,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 5847,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 13469,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 14990,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 18377,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 18799,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 20779,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 20862,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 21041,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 2
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 23221,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 3
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 26742,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 1
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 30587,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 4
+    },
+    {
+      "n": 6,
+      "t": 3,
+      "graph_mask": 32767,
+      "signals": 141,
+      "pairs": 9870,
+      "distance": 5
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 0,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 0
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 35678,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 0
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 155994,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 1
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 394132,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 0
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 684367,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 1
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 690143,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 1008437,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 1043609,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 1284842,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 1345633,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 1485157,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 1676787,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 1752482,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 1799307,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 1940723,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 4
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 1941404,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 2080247,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 5
+    },
+    {
+      "n": 7,
+      "t": 1,
+      "graph_mask": 2097151,
+      "signals": 43,
+      "pairs": 903,
+      "distance": 6
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 0,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 0
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 35678,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 0
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 155994,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 1
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 394132,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 0
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 684367,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 1
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 690143,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 1008437,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 1043609,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 1284842,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 1345633,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 1485157,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 1676787,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 1752482,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 1799307,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 1940723,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 4
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 1941404,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 2080247,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 5
+    },
+    {
+      "n": 7,
+      "t": 2,
+      "graph_mask": 2097151,
+      "signals": 253,
+      "pairs": 31878,
+      "distance": 6
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 0,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 0
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 35678,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 0
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 155994,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 1
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 394132,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 0
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 684367,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 1
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 690143,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 1008437,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 1043609,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 1284842,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 1345633,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 1485157,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 1676787,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 1752482,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 1799307,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 3
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 1940723,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 4
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 1941404,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 2
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 2080247,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 5
+    },
+    {
+      "n": 7,
+      "t": 3,
+      "graph_mask": 2097151,
+      "signals": 393,
+      "pairs": 77028,
+      "distance": 6
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 0,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 0
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 47613738,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 86278514,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 91156254,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 116746407,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 131393138,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 145304437,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 153294244,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 161967892,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 168574201,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 172236993,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 174400713,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 3
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 203284083,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 3
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 225840438,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 248279523,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 4
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 250443243,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 5
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 250719720,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 3
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 266271735,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 6
+    },
+    {
+      "n": 8,
+      "t": 1,
+      "graph_mask": 268435455,
+      "signals": 57,
+      "pairs": 1596,
+      "distance": 7
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 0,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 0
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 47613738,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 86278514,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 91156254,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 116746407,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 131393138,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 145304437,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 153294244,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 161967892,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 168574201,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 172236993,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 174400713,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 3
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 203284083,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 3
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 225840438,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 248279523,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 4
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 250443243,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 5
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 250719720,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 3
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 266271735,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 6
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "graph_mask": 268435455,
+      "signals": 477,
+      "pairs": 113526,
+      "distance": 7
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 0,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 0
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 47613738,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 86278514,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 91156254,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 116746407,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 131393138,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 145304437,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 153294244,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 1
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 161967892,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 168574201,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 172236993,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 174400713,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 3
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 203284083,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 3
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 225840438,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 2
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 248279523,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 4
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 250443243,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 5
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 250719720,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 3
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 266271735,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 6
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "graph_mask": 268435455,
+      "signals": 1037,
+      "pairs": 537166,
+      "distance": 7
+    }
+  ],
+  "decoder": {
+    "exhaustive_position_patterns": 2100,
+    "stress_patterns": 370,
+    "invalid_budget_rejected": 1,
+    "too_many_erasures_rejected": 1
+  },
+  "boundary_ambiguity": [
+    {
+      "n": 3,
+      "d": 2,
+      "e": 1,
+      "s": 0,
+      "p": [
+        0,
+        1,
+        2
+      ],
+      "q": [
+        2,
+        1,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1
+      ]
+    },
+    {
+      "n": 4,
+      "d": 2,
+      "e": 1,
+      "s": 0,
+      "p": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "q": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1
+      ]
+    },
+    {
+      "n": 4,
+      "d": 3,
+      "e": 1,
+      "s": 1,
+      "p": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "q": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "n": 5,
+      "d": 2,
+      "e": 1,
+      "s": 0,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "q": [
+        4,
+        1,
+        2,
+        3,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1
+      ]
+    },
+    {
+      "n": 5,
+      "d": 3,
+      "e": 1,
+      "s": 1,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "q": [
+        4,
+        1,
+        2,
+        3,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "n": 5,
+      "d": 4,
+      "e": 2,
+      "s": 0,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "q": [
+        4,
+        1,
+        2,
+        3,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "n": 6,
+      "d": 2,
+      "e": 1,
+      "s": 0,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1
+      ]
+    },
+    {
+      "n": 6,
+      "d": 3,
+      "e": 1,
+      "s": 1,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "n": 6,
+      "d": 5,
+      "e": 2,
+      "s": 1,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "n": 9,
+      "d": 2,
+      "e": 1,
+      "s": 0,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "q": [
+        8,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1
+      ]
+    },
+    {
+      "n": 9,
+      "d": 3,
+      "e": 1,
+      "s": 1,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "q": [
+        8,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "n": 9,
+      "d": 5,
+      "e": 2,
+      "s": 1,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "q": [
+        8,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "n": 9,
+      "d": 8,
+      "e": 4,
+      "s": 0,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "q": [
+        8,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "n": 12,
+      "d": 2,
+      "e": 1,
+      "s": 0,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "q": [
+        11,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1
+      ]
+    },
+    {
+      "n": 12,
+      "d": 3,
+      "e": 1,
+      "s": 1,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "q": [
+        11,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "n": 12,
+      "d": 5,
+      "e": 2,
+      "s": 1,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "q": [
+        11,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "n": 12,
+      "d": 11,
+      "e": 5,
+      "s": 1,
+      "p": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "q": [
+        11,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        0
+      ],
+      "differing_coordinates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "R2_n6": {
+    "families": 729,
+    "cartesian": 9,
+    "noncartesian": 720,
+    "permutations_per_family": 720,
+    "signature_checks": 524880
+  },
+  "status": "PASS"
+}

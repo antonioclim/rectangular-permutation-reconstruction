@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "all_interval_families": 33864,
+  "minima": [
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      6,
+      4
+    ]
+  ],
+  "even_product_collision_witnesses": 6074,
+  "even_product_direct_query_checks": 94560
+}

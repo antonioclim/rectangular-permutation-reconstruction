@@ -1,0 +1,63 @@
+{
+  "private_corner_witness_checks": [
+    {
+      "n": 3,
+      "rectangles": 9,
+      "triples": 36,
+      "types": {
+        "thin_row": 36
+      },
+      "direct_collision_measurement_checks": 72
+    },
+    {
+      "n": 4,
+      "rectangles": 36,
+      "triples": 144,
+      "types": {
+        "thin_row": 96,
+        "thin_col": 32,
+        "thick_both": 16
+      },
+      "direct_collision_measurement_checks": 2304
+    },
+    {
+      "n": 5,
+      "rectangles": 100,
+      "triples": 400,
+      "types": {
+        "thin_row": 200,
+        "thin_col": 100,
+        "thick_both": 100
+      },
+      "direct_collision_measurement_checks": 24400
+    },
+    {
+      "n": 6,
+      "rectangles": 225,
+      "triples": 900,
+      "types": {
+        "thin_row": 360,
+        "thin_col": 216,
+        "thick_both": 324
+      },
+      "direct_collision_measurement_checks": 144900
+    },
+    {
+      "n": 7,
+      "rectangles": 441,
+      "triples": 1764,
+      "types": {
+        "thin_row": 588,
+        "thin_col": 392,
+        "thick_both": 784
+      },
+      "direct_collision_measurement_checks": 610344
+    }
+  ],
+  "interval_normalisation_measurements": 29634,
+  "upper_bound_verification": {
+    "code_sizes_checked": 99,
+    "all_permutation_instances_checked": 46232,
+    "last_n": 8
+  }
+}

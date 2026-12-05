@@ -1,0 +1,37 @@
+{
+  "n": 3,
+  "perms": 6,
+  "queries": 9,
+  "distinct_pair_constraints": 15,
+  "solver_status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "bound": 4.0,
+  "obj": 4.0,
+  "sel": [
+    [
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      1,
+      2
+    ]
+  ],
+  "seconds": 0.016556196999999884
+}

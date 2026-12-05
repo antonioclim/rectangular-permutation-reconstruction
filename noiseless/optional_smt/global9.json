@@ -1,0 +1,13 @@
+{
+  "mode": "global9",
+  "solver": "4.13.3.0",
+  "timeout_ms": 30000,
+  "variables": 100,
+  "distinct_separation_clauses": 6040,
+  "budget": 9,
+  "additional_constraints": 0,
+  "result": "unknown\n(:reason-unknown \"timeout\")",
+  "seconds": 30.06,
+  "input_sha256": "ae4c0ca69f73ab3388896e73b5ead59e13699e353fe139ec2417369408443672",
+  "scope": "Exact SMT Boolean/cardinality formulation. Solver result only; no proof trace checked."
+}

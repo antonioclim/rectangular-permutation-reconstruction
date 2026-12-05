@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "sparse_rank_checks": 5007,
+  "forbidden_private_pairs_checked": 2162,
+  "private_pair_direct_measurements": 534166,
+  "all_permutation_instances": 409112,
+  "decoder_exhaustive": 720,
+  "decoder_stress_cases": 105,
+  "equality_orders_checked": 20,
+  "negative_control_single_swap_checks": 10800
+}

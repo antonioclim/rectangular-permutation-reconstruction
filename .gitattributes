@@ -1,0 +1,2 @@
+# Preserve exact scientific bytes on all platforms, including Windows.
+* -text

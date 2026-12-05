@@ -1,0 +1,39 @@
+{
+  "n": 5,
+  "target_queries": 9,
+  "candidate_rectangles": 100,
+  "pair_constraints": 6040,
+  "symmetry_representatives": [
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      2,
+      0,
+      2
+    ]
+  ],
+  "solver": "SciPy/HiGHS",
+  "scipy_version": "1.17.0",
+  "time_limit_seconds": 15,
+  "elapsed_seconds": 15.0697399339997,
+  "solver_status": 1,
+  "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "feasible_witness": [],
+  "independent_signature_check": false,
+  "exact_infeasibility_certificate": false,
+  "mathematical_bounds_if_no_witness": [
+    9,
+    10
+  ]
+}

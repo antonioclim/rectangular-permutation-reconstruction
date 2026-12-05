@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "n": 5,
+  "rectangles": 100,
+  "permutations": 120,
+  "unordered_permutation_pairs": 7140,
+  "distinct_constraints": 6040,
+  "minimal_constraints": 5740,
+  "symmetry_representatives": [
+    0,
+    1,
+    11
+  ]
+}

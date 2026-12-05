@@ -1,0 +1,15 @@
+{
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "compiler_flags": [
+    "-std=c++17",
+    "-O3",
+    "-march=native"
+  ],
+  "exploratory_search_limitations": {
+    "first_n5_search": "bounded attempt; no completed output, not proof",
+    "n7_local_search": "bounded; found 18-query witness, not optimality proof",
+    "n8_local_search": "tool timeout 45 seconds; no final JSON, no completed attempt count"
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+}

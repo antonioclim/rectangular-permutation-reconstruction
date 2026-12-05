@@ -1,0 +1,323 @@
+{
+  "status": "PASS",
+  "cases": 45,
+  "trials": 648,
+  "rows": [
+    {
+      "n": 3,
+      "d": 2,
+      "graph": "Harary",
+      "edges": 3,
+      "trials": 8
+    },
+    {
+      "n": 4,
+      "d": 2,
+      "graph": "Harary",
+      "edges": 4,
+      "trials": 8
+    },
+    {
+      "n": 4,
+      "d": 3,
+      "graph": "Harary",
+      "edges": 6,
+      "trials": 16
+    },
+    {
+      "n": 5,
+      "d": 2,
+      "graph": "Harary",
+      "edges": 5,
+      "trials": 8
+    },
+    {
+      "n": 5,
+      "d": 3,
+      "graph": "Harary",
+      "edges": 8,
+      "trials": 16
+    },
+    {
+      "n": 5,
+      "d": 4,
+      "graph": "Harary",
+      "edges": 10,
+      "trials": 16
+    },
+    {
+      "n": 6,
+      "d": 2,
+      "graph": "Harary",
+      "edges": 6,
+      "trials": 8
+    },
+    {
+      "n": 6,
+      "d": 3,
+      "graph": "Harary",
+      "edges": 9,
+      "trials": 16
+    },
+    {
+      "n": 6,
+      "d": 5,
+      "graph": "Harary",
+      "edges": 15,
+      "trials": 24
+    },
+    {
+      "n": 6,
+      "d": 1,
+      "graph": "Disconnected",
+      "edges": 4,
+      "trials": 8
+    },
+    {
+      "n": 6,
+      "d": 2,
+      "graph": "Disconnected",
+      "edges": 6,
+      "trials": 8
+    },
+    {
+      "n": 7,
+      "d": 2,
+      "graph": "Harary",
+      "edges": 7,
+      "trials": 8
+    },
+    {
+      "n": 7,
+      "d": 3,
+      "graph": "Harary",
+      "edges": 11,
+      "trials": 16
+    },
+    {
+      "n": 7,
+      "d": 5,
+      "graph": "Harary",
+      "edges": 18,
+      "trials": 24
+    },
+    {
+      "n": 8,
+      "d": 2,
+      "graph": "Harary",
+      "edges": 8,
+      "trials": 8
+    },
+    {
+      "n": 8,
+      "d": 3,
+      "graph": "Harary",
+      "edges": 12,
+      "trials": 16
+    },
+    {
+      "n": 8,
+      "d": 5,
+      "graph": "Harary",
+      "edges": 20,
+      "trials": 24
+    },
+    {
+      "n": 8,
+      "d": 3,
+      "graph": "Disconnected",
+      "edges": 12,
+      "trials": 16
+    },
+    {
+      "n": 9,
+      "d": 2,
+      "graph": "Harary",
+      "edges": 9,
+      "trials": 8
+    },
+    {
+      "n": 9,
+      "d": 3,
+      "graph": "Harary",
+      "edges": 14,
+      "trials": 16
+    },
+    {
+      "n": 9,
+      "d": 5,
+      "graph": "Harary",
+      "edges": 23,
+      "trials": 24
+    },
+    {
+      "n": 9,
+      "d": 1,
+      "graph": "Disconnected",
+      "edges": 6,
+      "trials": 8
+    },
+    {
+      "n": 9,
+      "d": 2,
+      "graph": "Disconnected",
+      "edges": 9,
+      "trials": 8
+    },
+    {
+      "n": 10,
+      "d": 2,
+      "graph": "Harary",
+      "edges": 10,
+      "trials": 8
+    },
+    {
+      "n": 10,
+      "d": 3,
+      "graph": "Harary",
+      "edges": 15,
+      "trials": 16
+    },
+    {
+      "n": 10,
+      "d": 5,
+      "graph": "Harary",
+      "edges": 25,
+      "trials": 24
+    },
+    {
+      "n": 10,
+      "d": 4,
+      "graph": "Disconnected",
+      "edges": 20,
+      "trials": 16
+    },
+    {
+      "n": 12,
+      "d": 2,
+      "graph": "Harary",
+      "edges": 12,
+      "trials": 8
+    },
+    {
+      "n": 12,
+      "d": 3,
+      "graph": "Harary",
+      "edges": 18,
+      "trials": 16
+    },
+    {
+      "n": 12,
+      "d": 5,
+      "graph": "Harary",
+      "edges": 30,
+      "trials": 24
+    },
+    {
+      "n": 12,
+      "d": 1,
+      "graph": "Disconnected",
+      "edges": 8,
+      "trials": 8
+    },
+    {
+      "n": 12,
+      "d": 2,
+      "graph": "Disconnected",
+      "edges": 12,
+      "trials": 8
+    },
+    {
+      "n": 12,
+      "d": 3,
+      "graph": "Disconnected",
+      "edges": 18,
+      "trials": 16
+    },
+    {
+      "n": 12,
+      "d": 5,
+      "graph": "Disconnected",
+      "edges": 30,
+      "trials": 24
+    },
+    {
+      "n": 16,
+      "d": 2,
+      "graph": "Harary",
+      "edges": 16,
+      "trials": 8
+    },
+    {
+      "n": 16,
+      "d": 3,
+      "graph": "Harary",
+      "edges": 24,
+      "trials": 16
+    },
+    {
+      "n": 16,
+      "d": 5,
+      "graph": "Harary",
+      "edges": 40,
+      "trials": 24
+    },
+    {
+      "n": 16,
+      "d": 3,
+      "graph": "Disconnected",
+      "edges": 24,
+      "trials": 16
+    },
+    {
+      "n": 24,
+      "d": 2,
+      "graph": "Harary",
+      "edges": 24,
+      "trials": 8
+    },
+    {
+      "n": 24,
+      "d": 3,
+      "graph": "Harary",
+      "edges": 36,
+      "trials": 16
+    },
+    {
+      "n": 24,
+      "d": 5,
+      "graph": "Harary",
+      "edges": 60,
+      "trials": 24
+    },
+    {
+      "n": 24,
+      "d": 1,
+      "graph": "Disconnected",
+      "edges": 16,
+      "trials": 8
+    },
+    {
+      "n": 24,
+      "d": 2,
+      "graph": "Disconnected",
+      "edges": 24,
+      "trials": 8
+    },
+    {
+      "n": 24,
+      "d": 3,
+      "graph": "Disconnected",
+      "edges": 36,
+      "trials": 16
+    },
+    {
+      "n": 24,
+      "d": 5,
+      "graph": "Disconnected",
+      "edges": 60,
+      "trials": 24
+    }
+  ],
+  "nonidentifying_control_kappa4": 0
+}

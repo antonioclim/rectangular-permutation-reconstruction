@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "n5_witness_signatures": 120,
+  "n7_surgery_signatures": 5040,
+  "surgery_totals": {
+    "orders": 40,
+    "signed_pairs": 219640,
+    "nonzero_disjoint_uv": 640,
+    "residual_cases": 80640
+  },
+  "cartesian_products": 44163,
+  "cartesian_direct_candidates": 95,
+  "cartesian_excluded_witnesses": 44068,
+  "cartesian_minima": {
+    "3": 4,
+    "4": 6,
+    "5": 12,
+    "6": 12
+  }
+}

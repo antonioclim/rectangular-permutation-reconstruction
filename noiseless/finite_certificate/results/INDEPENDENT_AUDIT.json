@@ -1,0 +1,87 @@
+{
+  "finite_certificate": {
+    "discarded_masks": 300,
+    "distinct_masks": 6040,
+    "minimal_masks": 5740,
+    "n": 5,
+    "pair_constraints": 7140,
+    "symmetry_actions": 200,
+    "symmetry_orbit_sizes": {
+      "0": 25,
+      "1": 50,
+      "11": 25
+    },
+    "symmetry_response_checks": 2400000,
+    "upper_witness_signatures": 120
+  },
+  "negative_controls_and_formulas": {
+    "bound_rows_recomputed": 240,
+    "collision_examples": [
+      {
+        "collision_answers": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "id": "M0-four",
+        "queries": 4,
+        "transposition_checks": 144
+      },
+      {
+        "collision_answers": [
+          1,
+          2,
+          1,
+          0,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "id": "M1-equality",
+        "queries": 12,
+        "transposition_checks": 10800
+      },
+      {
+        "collision_answers": [
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2
+        ],
+        "id": "M2-cut4-cut6",
+        "queries": 12,
+        "transposition_checks": 0
+      }
+    ],
+    "doubly_stochastic_exact_rational_query_checks": 12,
+    "odd_residue_failed_attempts": [
+      98,
+      338,
+      722
+    ],
+    "odd_residue_failed_total": 1158,
+    "q3_minimum_total_weight_six_distinct_3bit_strings": 7,
+    "q3_total_weight_if_three_queries": 6
+  },
+  "nested_manifest_entries": [
+    49,
+    18,
+    15
+  ],
+  "scope": "Independent direct counts and symmetry normalisation; no external formal proof; exact search replays separate.",
+  "status": "PASS"
+}

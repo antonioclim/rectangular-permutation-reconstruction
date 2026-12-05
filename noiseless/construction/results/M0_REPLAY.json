@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "manifest_files": 15,
+  "byte_identical_result_files": 2,
+  "independent_witness_verification": [
+    {
+      "n": 2,
+      "queries": 1,
+      "permutations": 2,
+      "historical_solver_status": 0
+    },
+    {
+      "n": 3,
+      "queries": 4,
+      "permutations": 6,
+      "historical_solver_status": 0
+    },
+    {
+      "n": 4,
+      "queries": 6,
+      "permutations": 24,
+      "historical_solver_status": 0
+    },
+    {
+      "n": 5,
+      "queries": 10,
+      "permutations": 120,
+      "historical_solver_status": 1
+    }
+  ],
+  "solver_rerun": false
+}

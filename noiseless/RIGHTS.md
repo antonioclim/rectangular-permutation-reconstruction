@@ -1,0 +1,5 @@
+# Rights and licences
+
+The author has authorised MIT for original software source and CC BY 4.0 for original documentation, generated inputs, results and tables, subject to rights held and applicable third-party rights. The scope is file-specific in `LICENSE_MAP.json`; `LICENSE` supplies the MIT text for code, and `LICENSE-CC-BY-4.0.md` links to the canonical CC BY legal code. The licence texts and notices are not relicensed. Metadata does not claim copyright in facts or public-domain material. The article itself is outside this distribution.
+
+No third-party source distributions, datasets, executables or solver binaries are bundled. Python standard library, GCC, NumPy, SciPy (including the HiGHS backend) and Z3 are separate dependencies under their own terms; obtain them independently and retain their original notices if redistributing them. The original C++ and Python implementations and generated evidence are provided as the author's own materials; this is not a warranty of third-party intellectual-property clearance. Bibliographic and algorithmic facts remain subject to their applicable attribution requirements.

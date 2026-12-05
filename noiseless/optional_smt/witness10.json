@@ -1,0 +1,13 @@
+{
+  "mode": "witness10",
+  "solver": "4.13.3.0",
+  "timeout_ms": 5000,
+  "variables": 100,
+  "distinct_separation_clauses": 6040,
+  "budget": 10,
+  "additional_constraints": 100,
+  "result": "sat\n(:reason-unknown \"no reason given\")",
+  "seconds": 0.108,
+  "input_sha256": "97594c49dd75724038fea098c3345d9b80754ad1170b97d67136765b606ccd47",
+  "scope": "Exact SMT Boolean/cardinality formulation. Solver result only; no proof trace checked."
+}

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "polynomial_cut_comparisons": 390,
+  "realised_cut_witnesses": 100,
+  "connected_product_cases": 86
+}

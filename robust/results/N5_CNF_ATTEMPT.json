@@ -1,0 +1,47 @@
+{
+  "status": "BOUNDED_ATTEMPT_NO_PROOF_CHECKER",
+  "masks": 6040,
+  "positive_query_variables": 100,
+  "roots": [
+    {
+      "returncode": 0,
+      "stdout": "{\"answer\": \"unknown\\n(:reason-unknown \\\"canceled\\\")\\n\", \"elapsed\": 5.0846992580000006, \"timeout_ms\": 5000}\n",
+      "stderr": "",
+      "root_zero_based": 0,
+      "variables": 1055,
+      "clauses": 8032,
+      "elapsed": 6.041733633999684
+    },
+    {
+      "returncode": 0,
+      "stdout": "{\"answer\": \"unknown\\n(:reason-unknown \\\"canceled\\\")\\n\", \"elapsed\": 5.065960494000137, \"timeout_ms\": 5000}\n",
+      "stderr": "",
+      "root_zero_based": 1,
+      "variables": 1055,
+      "clauses": 8032,
+      "elapsed": 5.753752218000045
+    },
+    {
+      "returncode": 0,
+      "stdout": "{\"answer\": \"unknown\\n(:reason-unknown \\\"canceled\\\")\\n\", \"elapsed\": 5.0664700759998595, \"timeout_ms\": 5000}\n",
+      "stderr": "",
+      "root_zero_based": 11,
+      "variables": 1055,
+      "clauses": 8032,
+      "elapsed": 5.767492205000053
+    }
+  ],
+  "witness_1_based": [
+    3,
+    15,
+    27,
+    47,
+    52,
+    57,
+    63,
+    69,
+    83,
+    96
+  ],
+  "proof_certificate": false
+}

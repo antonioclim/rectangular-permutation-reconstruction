@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "counts": {
+    "private_type_1": 5272,
+    "private_type_3": 760,
+    "private_triples": 19664,
+    "private_type_2": 5320,
+    "combined_code_orders": 40,
+    "residual_patterns": 80640,
+    "order7_signatures": 5040,
+    "deficient_binary_cuts": 8177,
+    "negative_controls": 3,
+    "median_decoder_cases": 795
+  },
+  "scope": "Direct corroboration, not a formal proof or independent human review."
+}

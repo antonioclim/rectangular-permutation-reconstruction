@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "patterns": 10568,
+  "three_switch_witnesses": 8208,
+  "not_excluded": 2360,
+  "pairwise_nonadjacent_patterns": 1168,
+  "direct_rectangle_checks": 16416
+}

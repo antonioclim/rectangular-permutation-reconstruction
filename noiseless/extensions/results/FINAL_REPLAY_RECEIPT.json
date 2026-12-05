@@ -1,0 +1,28 @@
+{
+  "M0_and_M1_recomputed": true,
+  "M0_manifest_entries": 15,
+  "M1_manifest_entries": 18,
+  "M2_regenerated_payloads_byte_identical": [
+    "MATH_AUDIT.json",
+    "EQUALITY_AUDIT.json",
+    "n5_constraints.txt",
+    "n5_all_constraints.txt"
+  ],
+  "exact_search_exit_zero": 6,
+  "exact_search_logs_identical": 6,
+  "exact_search_nodes": [
+    26544649,
+    26529632,
+    27159240,
+    27330017,
+    27310231,
+    27863720
+  ],
+  "exact_search_stderr_identical": 6,
+  "exact_search_total_nodes": 162737489,
+  "initial_manifest_entries_verified": 48,
+  "method": "Fresh extraction; full verifier progressed through M0/M1, finite audits, constraint regeneration and compilation but combined call timed out in C++ replay. Replayed all six roots separately using the newly compiled binaries and regenerated constraints; compared stdout, stderr and exit receipts byte-for-byte. The timeout is preserved here, not counted as proof.",
+  "old_MILP_and_exploratory_heuristics_not_rerun": true,
+  "scope": "Local exact computations; no proof-assistant formalisation or external peer review.",
+  "status": "PASS_STAGED_RECEPTION"
+}

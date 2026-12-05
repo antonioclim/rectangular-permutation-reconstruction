@@ -1,0 +1,1186 @@
+{
+  "cartesian_counterexample": {
+    "A": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "B": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "answers": [
+      2,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      2
+    ],
+    "p": [
+      0,
+      1,
+      5,
+      3,
+      4,
+      2
+    ],
+    "q": [
+      1,
+      0,
+      2,
+      4,
+      3,
+      5
+    ]
+  },
+  "cartesian_partition_audit": [
+    {
+      "counterexample": null,
+      "counts": {
+        "direct_candidates": 1,
+        "excluded_cut2": 24,
+        "injective": 1
+      },
+      "minimum": 4,
+      "n": 3,
+      "partition_products": 25,
+      "partitions_per_axis": 5
+    },
+    {
+      "counterexample": null,
+      "counts": {
+        "direct_candidates": 3,
+        "excluded_cut2": 221,
+        "excluded_two_cut4": 1,
+        "injective": 3
+      },
+      "minimum": 6,
+      "n": 4,
+      "partition_products": 225,
+      "partitions_per_axis": 15
+    },
+    {
+      "counterexample": null,
+      "counts": {
+        "direct_candidates": 11,
+        "excluded_cut2": 2668,
+        "excluded_two_cut4": 25,
+        "injective": 11
+      },
+      "minimum": 12,
+      "n": 5,
+      "partition_products": 2704,
+      "partitions_per_axis": 52
+    },
+    {
+      "counterexample": {
+        "A": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "B": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "answers": [
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          2
+        ],
+        "lambda_A": 6,
+        "lambda_B": 4,
+        "p": [
+          0,
+          1,
+          5,
+          3,
+          4,
+          2
+        ],
+        "q": [
+          1,
+          0,
+          2,
+          4,
+          3,
+          5
+        ]
+      },
+      "counts": {
+        "direct_candidates": 80,
+        "excluded_cut2": 40768,
+        "excluded_two_cut4": 361,
+        "injective": 74,
+        "necessary_not_sufficient": 6
+      },
+      "minimum": 12,
+      "n": 6,
+      "partition_products": 41209,
+      "partitions_per_axis": 203
+    }
+  ],
+  "n5_witness_signatures": 120,
+  "n7_surgery_queries": [
+    [
+      0,
+      3,
+      0,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      4
+    ],
+    [
+      0,
+      3,
+      4,
+      6
+    ],
+    [
+      0,
+      3,
+      1,
+      3
+    ],
+    [
+      0,
+      3,
+      3,
+      5
+    ],
+    [
+      1,
+      4,
+      0,
+      2
+    ],
+    [
+      1,
+      4,
+      2,
+      4
+    ],
+    [
+      1,
+      4,
+      4,
+      6
+    ],
+    [
+      1,
+      4,
+      1,
+      3
+    ],
+    [
+      1,
+      4,
+      3,
+      5
+    ],
+    [
+      2,
+      5,
+      0,
+      2
+    ],
+    [
+      2,
+      5,
+      4,
+      6
+    ],
+    [
+      2,
+      5,
+      1,
+      3
+    ],
+    [
+      2,
+      5,
+      3,
+      5
+    ],
+    [
+      2,
+      6,
+      2,
+      4
+    ],
+    [
+      2,
+      6,
+      0,
+      5
+    ],
+    [
+      5,
+      6,
+      1,
+      4
+    ],
+    [
+      5,
+      6,
+      3,
+      6
+    ]
+  ],
+  "n7_surgery_signatures": 5040,
+  "scope": "exact finite corroboration; arbitrary-order claims established by proof",
+  "surgery_residuals": [
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "n": 7,
+      "nonzero_disjoint_uv": 16,
+      "queries": 18,
+      "residual_cases": 128,
+      "signed_pairs": 42,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          10
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "n": 11,
+      "nonzero_disjoint_uv": 16,
+      "queries": 45,
+      "residual_cases": 256,
+      "signed_pairs": 110,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          12
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "n": 13,
+      "nonzero_disjoint_uv": 16,
+      "queries": 60,
+      "residual_cases": 320,
+      "signed_pairs": 156,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          16
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "n": 17,
+      "nonzero_disjoint_uv": 16,
+      "queries": 104,
+      "residual_cases": 448,
+      "signed_pairs": 272,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          18
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "n": 19,
+      "nonzero_disjoint_uv": 16,
+      "queries": 126,
+      "residual_cases": 512,
+      "signed_pairs": 342,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          22
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          19,
+          20
+        ]
+      ],
+      "n": 23,
+      "nonzero_disjoint_uv": 16,
+      "queries": 187,
+      "residual_cases": 640,
+      "signed_pairs": 506,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          24
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "n": 25,
+      "nonzero_disjoint_uv": 16,
+      "queries": 216,
+      "residual_cases": 704,
+      "signed_pairs": 600,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          28
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          25,
+          26
+        ]
+      ],
+      "n": 29,
+      "nonzero_disjoint_uv": 16,
+      "queries": 294,
+      "residual_cases": 832,
+      "signed_pairs": 812,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          30
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "n": 31,
+      "nonzero_disjoint_uv": 16,
+      "queries": 330,
+      "residual_cases": 896,
+      "signed_pairs": 930,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          34
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          31,
+          32
+        ]
+      ],
+      "n": 35,
+      "nonzero_disjoint_uv": 16,
+      "queries": 425,
+      "residual_cases": 1024,
+      "signed_pairs": 1190,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          36
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          34,
+          35
+        ]
+      ],
+      "n": 37,
+      "nonzero_disjoint_uv": 16,
+      "queries": 468,
+      "residual_cases": 1088,
+      "signed_pairs": 1332,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          40
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          37,
+          38
+        ]
+      ],
+      "n": 41,
+      "nonzero_disjoint_uv": 16,
+      "queries": 580,
+      "residual_cases": 1216,
+      "signed_pairs": 1640,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          42
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "n": 43,
+      "nonzero_disjoint_uv": 16,
+      "queries": 630,
+      "residual_cases": 1280,
+      "signed_pairs": 1806,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          46
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          43,
+          44
+        ]
+      ],
+      "n": 47,
+      "nonzero_disjoint_uv": 16,
+      "queries": 759,
+      "residual_cases": 1408,
+      "signed_pairs": 2162,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          48
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          46,
+          47
+        ]
+      ],
+      "n": 49,
+      "nonzero_disjoint_uv": 16,
+      "queries": 816,
+      "residual_cases": 1472,
+      "signed_pairs": 2352,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          52
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          49,
+          50
+        ]
+      ],
+      "n": 53,
+      "nonzero_disjoint_uv": 16,
+      "queries": 962,
+      "residual_cases": 1600,
+      "signed_pairs": 2756,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          54
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          52,
+          53
+        ]
+      ],
+      "n": 55,
+      "nonzero_disjoint_uv": 16,
+      "queries": 1026,
+      "residual_cases": 1664,
+      "signed_pairs": 2970,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          58
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          55,
+          56
+        ]
+      ],
+      "n": 59,
+      "nonzero_disjoint_uv": 16,
+      "queries": 1189,
+      "residual_cases": 1792,
+      "signed_pairs": 3422,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          60
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          58,
+          59
+        ]
+      ],
+      "n": 61,
+      "nonzero_disjoint_uv": 16,
+      "queries": 1260,
+      "residual_cases": 1856,
+      "signed_pairs": 3660,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          64
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          61,
+          62
+        ]
+      ],
+      "n": 65,
+      "nonzero_disjoint_uv": 16,
+      "queries": 1440,
+      "residual_cases": 1984,
+      "signed_pairs": 4160,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          66
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          64,
+          65
+        ]
+      ],
+      "n": 67,
+      "nonzero_disjoint_uv": 16,
+      "queries": 1518,
+      "residual_cases": 2048,
+      "signed_pairs": 4422,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          70
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          67,
+          68
+        ]
+      ],
+      "n": 71,
+      "nonzero_disjoint_uv": 16,
+      "queries": 1715,
+      "residual_cases": 2176,
+      "signed_pairs": 4970,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          72
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          70,
+          71
+        ]
+      ],
+      "n": 73,
+      "nonzero_disjoint_uv": 16,
+      "queries": 1800,
+      "residual_cases": 2240,
+      "signed_pairs": 5256,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          76
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          73,
+          74
+        ]
+      ],
+      "n": 77,
+      "nonzero_disjoint_uv": 16,
+      "queries": 2014,
+      "residual_cases": 2368,
+      "signed_pairs": 5852,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          78
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          76,
+          77
+        ]
+      ],
+      "n": 79,
+      "nonzero_disjoint_uv": 16,
+      "queries": 2106,
+      "residual_cases": 2432,
+      "signed_pairs": 6162,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          82
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          79,
+          80
+        ]
+      ],
+      "n": 83,
+      "nonzero_disjoint_uv": 16,
+      "queries": 2337,
+      "residual_cases": 2560,
+      "signed_pairs": 6806,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          84
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          82,
+          83
+        ]
+      ],
+      "n": 85,
+      "nonzero_disjoint_uv": 16,
+      "queries": 2436,
+      "residual_cases": 2624,
+      "signed_pairs": 7140,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          88
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          85,
+          86
+        ]
+      ],
+      "n": 89,
+      "nonzero_disjoint_uv": 16,
+      "queries": 2684,
+      "residual_cases": 2752,
+      "signed_pairs": 7832,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          90
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          88,
+          89
+        ]
+      ],
+      "n": 91,
+      "nonzero_disjoint_uv": 16,
+      "queries": 2790,
+      "residual_cases": 2816,
+      "signed_pairs": 8190,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          94
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          91,
+          92
+        ]
+      ],
+      "n": 95,
+      "nonzero_disjoint_uv": 16,
+      "queries": 3055,
+      "residual_cases": 2944,
+      "signed_pairs": 8930,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          96
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          94,
+          95
+        ]
+      ],
+      "n": 97,
+      "nonzero_disjoint_uv": 16,
+      "queries": 3168,
+      "residual_cases": 3008,
+      "signed_pairs": 9312,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          100
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          97,
+          98
+        ]
+      ],
+      "n": 101,
+      "nonzero_disjoint_uv": 16,
+      "queries": 3450,
+      "residual_cases": 3136,
+      "signed_pairs": 10100,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          102
+        ],
+        [
+          33,
+          34
+        ],
+        [
+          100,
+          101
+        ]
+      ],
+      "n": 103,
+      "nonzero_disjoint_uv": 16,
+      "queries": 3570,
+      "residual_cases": 3200,
+      "signed_pairs": 10506,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          106
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          103,
+          104
+        ]
+      ],
+      "n": 107,
+      "nonzero_disjoint_uv": 16,
+      "queries": 3869,
+      "residual_cases": 3328,
+      "signed_pairs": 11342,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          108
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          106,
+          107
+        ]
+      ],
+      "n": 109,
+      "nonzero_disjoint_uv": 16,
+      "queries": 3996,
+      "residual_cases": 3392,
+      "signed_pairs": 11772,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          112
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          109,
+          110
+        ]
+      ],
+      "n": 113,
+      "nonzero_disjoint_uv": 16,
+      "queries": 4312,
+      "residual_cases": 3520,
+      "signed_pairs": 12656,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          114
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          112,
+          113
+        ]
+      ],
+      "n": 115,
+      "nonzero_disjoint_uv": 16,
+      "queries": 4446,
+      "residual_cases": 3584,
+      "signed_pairs": 13110,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          118
+        ],
+        [
+          38,
+          39
+        ],
+        [
+          115,
+          116
+        ]
+      ],
+      "n": 119,
+      "nonzero_disjoint_uv": 16,
+      "queries": 4779,
+      "residual_cases": 3712,
+      "signed_pairs": 14042,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          120
+        ],
+        [
+          39,
+          40
+        ],
+        [
+          118,
+          119
+        ]
+      ],
+      "n": 121,
+      "nonzero_disjoint_uv": 16,
+      "queries": 4920,
+      "residual_cases": 3776,
+      "signed_pairs": 14520,
+      "status": "PASS"
+    },
+    {
+      "missing_cut_pairs": [
+        [
+          0,
+          124
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          121,
+          122
+        ]
+      ],
+      "n": 125,
+      "nonzero_disjoint_uv": 16,
+      "queries": 5270,
+      "residual_cases": 3904,
+      "signed_pairs": 15500,
+      "status": "PASS"
+    }
+  ],
+  "surgery_totals": {
+    "nonzero_disjoint_uv": 640,
+    "orders": 40,
+    "residual_cases": 80640,
+    "signed_pairs": 219640
+  }
+}
